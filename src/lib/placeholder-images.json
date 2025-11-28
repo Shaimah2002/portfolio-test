@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "case-study-1",
+      "description": "Abstract gradient for a fintech app redesign case study.",
+      "imageUrl": "https://images.unsplash.com/photo-1726056652605-c4cf751ec0df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmaW50ZWNoJTIwYXBwfGVufDB8fHx8MTc2NDI1MzUxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fintech app"
+    },
+    {
+      "id": "case-study-2",
+      "description": "Clean mockup of a SaaS platform UI.",
+      "imageUrl": "https://images.unsplash.com/photo-1752422397928-9b0f66571222?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzYWFzJTIwcGxhdGZvcm18ZW58MHx8fHwxNzY0Mjc3MDIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "saas platform"
+    },
+    {
+      "id": "case-study-3",
+      "description": "Minimalist desk setup with design tools on a laptop for a mobile social app case study.",
+      "imageUrl": "https://images.unsplash.com/photo-1597075095391-f15c2f9f359a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzb2NpYWwlMjBhcHB8ZW58MHx8fHwxNzY0MzMwNjk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "social app"
+    },
+    {
+      "id": "case-study-4",
+      "description": "Abstract colorful shapes for an e-commerce experience case study.",
+      "imageUrl": "https://images.unsplash.com/photo-1527689368864-3a821dbccc34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlY29tbWVyY2UlMjB3ZWJzaXRlfGVufDB8fHx8MTc2NDMyMTY4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ecommerce website"
+    },
+    {
+      "id": "case-study-5",
+      "description": "Abstract shapes for a travel app case study.",
+      "imageUrl": "https://images.unsplash.com/photo-1528033978085-52f315289665?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0cmF2ZWwlMjBhcHB8ZW58MHx8fHwxNzY0MzMwNjk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "travel app"
+    },
+    {
+      "id": "about-headshot",
+      "description": "Professional headshot of Olivia Chen.",
+      "imageUrl": "https://images.unsplash.com/photo-1652471943570-f3590a4e52ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdHxlbnwwfHx8fDE3NjQyMjI1MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional headshot"
+    },
+    {
+      "id": "wireframe-1",
+      "description": "An example wireframe for a case study.",
+      "imageUrl": "https://images.unsplash.com/photo-1622117515670-fcb02499491f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3aXJlZnJhbWUlMjB1aXxlbnwwfHx8fDE3NjQzMzA2OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wireframe ui"
+    },
+    {
+      "id": "user-flow-1",
+      "description": "An example user flow diagram for a case study.",
+      "imageUrl": "https://images.unsplash.com/photo-1646617747609-45b466ace9a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx1c2VyJTIwZmxvd3xlbnwwfHx8fDE3NjQzMzA2OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "user flow"
+    }
+  ]
 }
