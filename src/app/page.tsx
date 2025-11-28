@@ -10,7 +10,7 @@ export default function Home() {
       <div className="@container">
         <div className="flex flex-col gap-8 px-4 py-16 sm:py-24">
           <div className="flex flex-col gap-4 text-left max-w-3xl mx-auto text-center">
-            <h1 className="text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+            <h1 className="text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] text-primary">
               Designing intuitive digital products that bridge user needs and business goals.
             </h1>
             <h2 className="text-muted-foreground text-base font-normal leading-normal @[480px]:text-lg @[480px]:font-normal @[480px]:leading-normal">
