@@ -28,7 +28,7 @@ export default function CaseStudyCard({
       )}
     >
       <div className="absolute inset-0 bg-black/20 z-10" />
-      <div className="relative w-full h-full">
+      <div className="relative w-full h-full aspect-video">
         <Image
           src={imageUrl}
           alt={title}
@@ -38,9 +38,9 @@ export default function CaseStudyCard({
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
       </div>
-      <div className="absolute bottom-0 left-0 p-6">
-        <p className="text-white text-xl font-bold leading-tight z-20">{title}</p>
-        <p className="text-white/80 text-sm font-medium z-20">{category}</p>
+      <div className="absolute bottom-0 left-0 p-6 z-20">
+        <p className="text-white text-xl font-bold leading-tight ">{title}</p>
+        <p className="text-white/80 text-sm font-medium">{category}</p>
       </div>
     </Link>
   );

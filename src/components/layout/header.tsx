@@ -1,4 +1,3 @@
-
 'use client';
 
 import Link from 'next/link';
@@ -23,10 +22,10 @@ export default function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="flex items-center justify-between whitespace-nowrap border-b border-solid border-border px-4 sm:px-10 py-4">
+    <header className="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-800 px-4 sm:px-10 py-4">
       <Link href="/" className="flex items-center gap-4">
         <Logo />
-        <h2 className="text-foreground text-lg font-bold leading-tight tracking-tight">
+        <h2 className="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">
           Olivia Chen
         </h2>
       </Link>
@@ -41,7 +40,8 @@ export default function Header() {
                 'text-sm transition-colors',
                 isActive
                   ? 'text-primary font-bold'
-                  : 'text-muted-foreground hover:text-primary font-medium'
+                  : 'text-muted-foreground hover:text-primary font-medium',
+                'leading-normal'
               )}
             >
               {link.label}

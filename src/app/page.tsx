@@ -10,17 +10,17 @@ export default function Home() {
       <div className="@container">
         <div className="flex flex-col gap-8 px-4 py-16 sm:py-24">
           <div className="flex flex-col gap-4 text-left max-w-3xl mx-auto text-center">
-            <h1 className="text-4xl font-black leading-tight tracking-tighter md:text-5xl">
+            <h1 className="text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
               Designing intuitive digital products that bridge user needs and business goals.
             </h1>
-            <h2 className="text-muted-foreground text-base font-normal leading-normal md:text-lg">
+            <h2 className="text-muted-foreground text-base font-normal leading-normal @[480px]:text-lg @[480px]:font-normal @[480px]:leading-normal">
               Product Designer specializing in human-centered experiences.
             </h2>
           </div>
         </div>
       </div>
 
-      <h2 className="text-2xl font-bold leading-tight tracking-tight px-4 pb-4 pt-5">
+      <h2 className="text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-4 pt-5">
         Featured Case Studies
       </h2>
 

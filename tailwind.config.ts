@@ -10,6 +10,7 @@ export default {
   theme: {
     extend: {
       fontFamily: {
+        display: ['Inter', 'sans-serif'],
         body: ['Inter', 'sans-serif'],
         headline: ['Inter', 'sans-serif'],
         code: ['monospace'],
@@ -57,7 +58,10 @@ export default {
         },
       },
       borderRadius: {
-        lg: 'var(--radius)',
+        lg: '0.5rem',
+        xl: '0.75rem',
+        full: '9999px',
+        DEFAULT: '0.25rem',
         md: 'calc(var(--radius) - 2px)',
         sm: 'calc(var(--radius) - 4px)',
       },
